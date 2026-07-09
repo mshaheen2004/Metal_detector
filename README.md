@@ -27,4 +27,18 @@ What sets this project apart is its dual-core architecture and wireless telemetr
 | 8. | Battery | Provides power to the circuit |
 | 9. | Battery Charging module | Recharges battery safely and efficiently. |
 
+## 🔍 Troubleshooting Guide
 
+### 1. Small Objects Are Not Being Detected
+* **Fix:** Reduce the `THRESHOLD` value inside your code (for example, lower it from `80` down to `50`). Lowering this value increases the software's sensitivity, allowing it to catch the tiny signal deviations caused by small objects like rings or small coins.
+
+### 2. The Coil Is Not Detecting Any Metal at All
+* **Fix:** Scrape the enamel insulation coating off the copper wire ends. Magnet wire features a clear, invisible protective layer that blocks electricity. Use sandpaper or a hobby knife to thoroughly scratch both wire ends down to the bare, shiny copper before soldering them to the circuit.
+
+### 3. The System Is Glitching or Beeping Constantly
+* **Fix:** Establish a solid **Common Ground**. Ensure a direct jumper wire links the ESP32 `GND` pin to the Negative (`-`) terminal of your battery charging module. All components must share the same zero-voltage reference to eliminate electrical noise.
+
+### 4. How to Verify If the Coil Is Wound Correctly
+* **Fix:** Test continuity and resistance using a digital multimeter:
+  * **Continuity:** Set your meter to the continuity mode (the beep setting) and check from end to end to ensure there are no hidden breaks in your winding.
+  * **Resistance:** Switch to the lowest Ohm ($\Omega$) setting. A properly wound search coil should register a very low resistance value, typically between **$0.5\ \Omega$ and $2\ \Omega$**.
