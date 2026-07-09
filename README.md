@@ -42,3 +42,10 @@ What sets this project apart is its dual-core architecture and wireless telemetr
 * **Fix:** Test continuity and resistance using a digital multimeter:
   * **Continuity:** Set your meter to the continuity mode (the beep setting) and check from end to end to ensure there are no hidden breaks in your winding.
   * **Resistance:** Switch to the lowest Ohm ($\Omega$) setting. A properly wound search coil should register a very low resistance value, typically between **$0.5\ \Omega$ and $2\ \Omega$**.
+
+  ## 🔗 Related Projects
+
+If you enjoyed this project, check out these other ESP32-based tutorials:
+* 🎙️ [ESP32 Speech-to-Text Using AI](https://circuitdigest.com/microcontroller-projects/esp32-speech-to-text-using-ai) – Convert spoken audio into digital text using machine learning on the ESP32.
+* ⏰ [Speaking Alarm Clock Using Xiao ESP32-S3](https://circuitdigest.com/microcontroller-projects/speaking-alarm-clock-using-xiao-esp32-s3) – Build an audio-assisted smart alarm system with micro-sized development boards.
+* ⚡ [IoT-Based Smart Energy Meter with SMS Alert](https://circuitdigest.com/microcontroller-projects/iot-based-smart-energy-meter-with-sms-alert) – Track electrical usage telemetry over the web and receive mobile notifications.
