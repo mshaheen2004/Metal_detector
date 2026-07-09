@@ -1,4 +1,4 @@
-# Build an ESP32 Based Metal Detector
+# Build an ESP32 Based Metal Detector System
 metal detection and distance measurement
 
 ## 📖 Project Overview
