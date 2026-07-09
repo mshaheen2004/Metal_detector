@@ -27,6 +27,21 @@ What sets this project apart is its dual-core architecture and wireless telemetr
 | 8. | Battery | Provides power to the circuit |
 | 9. | Battery Charging module | Recharges battery safely and efficiently. |
 
+## ⚙️ How It Works
+
+### 1. Pulse Induction Method
+This project uses a Pulse Induction (PI) method for metal detection. The circuit sends a high pulse from the digital pins of the ESP32 to our hand-wound copper coil. After a short period, the pulse is suddenly cut off, creating a magnetic field around the coil. 
+
+When there is no metal near the coil, the magnetic field collapses instantly, causing the voltage to decay rapidly. However, when a metal object is close by, the collapsing magnetic field induces a current—called an **eddy current**—inside the metal target. This eddy current generates its own secondary magnetic field, which opposes the collapse and slows down the overall decay rate, leaving a measurable voltage that stays above our threshold.
+
+### 2. Accessing the Web Dashboard
+When the physical hardware is turned ON, you can access the telemetry dashboard with these steps:
+1. Connect your smartphone's Wi-Fi to the ESP32 access point using the password defined in the code.
+2. Open a web browser (like Google Chrome) and type the IP address displayed in the Arduino Serial Monitor.
+3. Hit enter, and the monitoring webpage will load, allowing you to track the metal detector data in real time.
+
+*(Note: For a similar alternative setup, you can also check out our [Arduino Metal Detector](https://circuitdigest.com/microcontroller-projects/diy-arduino-metal-detector-project) project to see how a metal detector can be integrated using an Arduino Nano.)*
+
 ## 🔍 Troubleshooting Guide
 
 ### 1. Small Objects Are Not Being Detected
