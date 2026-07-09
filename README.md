@@ -1,5 +1,6 @@
 # Metal_detector
 metal detection and distance measurement 
+
 ##📖 Project Overview
 This repository features a complete, open-source guide to building a standalone Pulse Induction (PI) Metal Detector from scratch using an affordable, Wi-Fi-enabled ESP32 microcontroller. Instead of relying on expensive, specialized integrated sensors, this project utilizes a simple hand-wound copper coil and a basic hobbyist-grade switching circuit to scan for targets.
 What sets this project apart is its dual-core architecture and wireless telemetry. While one core handles high-speed induction sampling and zero-latency audio feedback, the second core serves a live, mobile-friendly web dashboard. This allows any smartphone connected to the device's Wi-Fi network to track target metrics, depth estimations, and raw signal data in real time.
