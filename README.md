@@ -8,10 +8,10 @@ What sets this project apart is its dual-core architecture and wireless telemetr
 
 ## ⚙️ Core Architecture & Features
 
-##•	Pulse Induction (PI) Engine: Employs high-frequency magnetic pulse sampling that easily ignores wet sand, ground mineralization, and mud.
-##•	Dual-Core Execution: Core 0 runs high-speed signal sampling and non-blocking buzzer routines, while Core 1 manages the asynchronous wireless network traffic to prevent interface lag.
-##•	Wireless Mobile Dashboard: Web-based interface displaying real-time signal deviation (Diff), calculated depth estimations, and live threshold configurations.
-##•	Acoustic Telemetry: Drives a passive piezo buzzer using dynamic, proximity-aware clicking intervals that accelerate as a target approaches the coil.
+* **Pulse Induction (PI) Engine:** Employs high-frequency magnetic pulse sampling that easily ignores wet sand, ground mineralization, and mud.
+* **Dual-Core Execution:** Core 0 runs high-speed signal sampling and non-blocking buzzer routines, while Core 1 manages the asynchronous wireless network traffic to prevent interface lag.
+* **Wireless Mobile Dashboard:** Web-based interface displaying real-time signal deviation (Diff), calculated depth estimations, and live threshold configurations.
+* **Acoustic Telemetry:** Drives a passive piezo buzzer using dynamic, proximity-aware clicking intervals that accelerate as a target approaches the coil.
 
 ## 🛠️ Components needed
 
